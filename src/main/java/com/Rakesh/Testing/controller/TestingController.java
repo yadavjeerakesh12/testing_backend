@@ -15,7 +15,11 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins ={
+    "http://localhost:5173",
+    "https://testersite-beryl.vercel.app/"
+} )
+    
 public class TestingController {
     private final TestingService testservice;
 
